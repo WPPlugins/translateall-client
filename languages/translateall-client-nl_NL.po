@@ -1,0 +1,534 @@
+msgid ""
+msgstr "Project-Id-Version: translateall-client\nContent-Type: text/plain; charset=UTF-8\nPlural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "%s · %d existing translation blocks with HTML formatting"
+msgstr "%s · %d bestaande vertaalblokken met HTML-opmaak"
+
+msgid "A store URL cannot be migrated reliably."
+msgstr "Een winkeladres kan niet betrouwbaar worden overgenomen."
+
+msgid "A translated store URL could not be migrated:"
+msgstr "Een vertaald winkeladres kan niet worden overgenomen:"
+
+msgid "Action"
+msgstr "Actie"
+
+msgid "Activate an additional language in Languages to see a preview."
+msgstr "Activeer een extra taal onder Talen om een voorbeeld te zien."
+
+msgid "Active site languages"
+msgstr "Actieve winkeltalen"
+
+msgid "Add a custom language if it is missing from the list. It becomes your active target language."
+msgstr "Voeg een eigen taal toe wanneer die ontbreekt in de lijst. Die wordt je actieve doeltaal."
+
+msgid "Add language"
+msgstr "Taal toevoegen"
+
+msgid "Add the"
+msgstr "Voeg het blok"
+
+msgid "Appearance"
+msgstr "Weergave"
+
+msgid "Apply"
+msgstr "Toepassen"
+
+msgid "Back to page"
+msgstr "Terug naar pagina"
+
+msgid "Background"
+msgstr "Achtergrond"
+
+msgid "Bottom left"
+msgstr "Linksonder"
+
+msgid "Bottom right"
+msgstr "Rechtsonder"
+
+msgid "Browser language and preference"
+msgstr "Browsertaal en taalkeuze"
+
+msgid "Browser language settings saved."
+msgstr "De instellingen voor browsertaal zijn opgeslagen."
+
+msgid "Button label"
+msgstr "Label op de knop"
+
+msgid "Cart"
+msgstr "Winkelwagen"
+
+msgid "Change free target language"
+msgstr "Gratis doeltaal wijzigen"
+
+msgid "Changing the target language retains previously saved translations."
+msgstr "Als je van doeltaal wisselt, blijven je eerder opgeslagen vertalingen bewaard."
+
+msgid "Checkout preview ·"
+msgstr "Checkoutproef ·"
+
+msgid "Choose a language and a local page path."
+msgstr "Kies een taal en een lokaal paginapad."
+
+msgid "Choose a language and click text in the live preview to translate it."
+msgstr "Kies een taal en klik op een tekst in het livevoorbeeld om die te vertalen."
+
+msgid "Choose a new WordPress language or enter a code and name for a custom language."
+msgstr "Kies een nieuwe WordPress-taal of vul de taalcode en naam van een eigen taal in."
+
+msgid "Choose a public page, cart or checkout."
+msgstr "Kies een openbare pagina, winkelwagen of checkout."
+
+msgid "Choose a segment"
+msgstr "Kies een fragment"
+
+msgid "Choose a target language from the list or enter a valid WordPress locale and name."
+msgstr "Kies een doeltaal uit de lijst of geef een geldige WordPress-locale en naam op."
+
+msgid "Choose a target language from the list."
+msgstr "Kies een doeltaal uit de lijst."
+
+msgid "Choose an active content type and language."
+msgstr "Kies een actief inhoudstype en een actieve taal."
+
+msgid "Choose an available language slug of up to 12 characters, such as it or pt-br."
+msgstr "Kies een vrij taaladres van maximaal 12 tekens, bijvoorbeeld it of pt-br."
+
+msgid "Choose how and where visitors switch languages on your website."
+msgstr "Bepaal hoe en waar bezoekers op je website van taal kunnen wisselen."
+
+msgid "Choose your free target language"
+msgstr "Kies je gratis doeltaal"
+
+msgid "Classic menu location"
+msgstr "Klassieke menulocatie"
+
+msgid "Click text in the preview"
+msgstr "Klik op tekst in het voorbeeld"
+
+msgid "Click text in the preview or choose it from the list."
+msgstr "Klik op een tekst in het voorbeeld of kies die in de lijst."
+
+msgid "Content"
+msgstr "Inhoud"
+
+msgid "Counting · "
+msgstr "Tellen · "
+
+msgid "Custom WordPress locale"
+msgstr "Eigen WordPress-locale"
+
+msgid "Custom button text (optional)"
+msgstr "Eigen knoptekst (optioneel)"
+
+msgid "Custom colours"
+msgstr "Eigen kleuren"
+
+msgid "Custom style colours"
+msgstr "Kleuren voor de stijl Eigen kleuren"
+
+msgid "Dark"
+msgstr "Donker"
+
+msgid "Default language"
+msgstr "Standaardtaal"
+
+msgid "Dropdown"
+msgstr "Keuzelijst"
+
+msgid "Edit text"
+msgstr "Tekst aanpassen"
+
+msgid "Edit translation"
+msgstr "Vertaling bewerken"
+
+msgid "Enter a URL on this WordPress site."
+msgstr "Vul een adres binnen deze WordPress-site in."
+
+msgid "Enter a short name for the language."
+msgstr "Vul een korte naam voor de taal in."
+
+msgid "Estimate how many translatable source words your site has and how many still need translation per language."
+msgstr "Schat hoeveel vertaalbare bronwoorden je site heeft en hoeveel er nog ontbreken per taal."
+
+msgid "Existing translations"
+msgstr "Bestaande vertalingen"
+
+msgid "Find segments"
+msgstr "Fragmenten vinden"
+
+msgid "Flag only"
+msgstr "Alleen vlag"
+
+msgid "Floating language switcher"
+msgstr "Zwevende taalkiezer"
+
+msgid "Full screen"
+msgstr "Volledig scherm"
+
+msgid "Give the language a name of up to 120 bytes."
+msgstr "Geef de taal een naam van maximaal 120 bytes."
+
+msgid "Hide"
+msgstr "Verbergen"
+
+msgid "Import existing translations"
+msgstr "Bestaande vertalingen overnemen"
+
+msgid "Import existing translations and language URLs."
+msgstr "Neem bestaande vertalingen en taaladressen over."
+
+msgid "Insufficient permissions."
+msgstr "Onvoldoende rechten."
+
+msgid "Items"
+msgstr "Onderdelen"
+
+msgid "Language"
+msgstr "Taal"
+
+msgid "Language URL"
+msgstr "Taaladres"
+
+msgid "Language label"
+msgstr "Taalaanduiding"
+
+msgid "Language name"
+msgstr "Taalnaam"
+
+msgid "Language name and code"
+msgstr "Taalnaam en code"
+
+msgid "Language switcher"
+msgstr "Taalkiezer"
+
+msgid "Language switcher saved."
+msgstr "Taalkiezer opgeslagen."
+
+msgid "Language to edit"
+msgstr "Taal bewerken"
+
+msgid "Language to scan"
+msgstr "Taal voor de scan"
+
+msgid "Languages"
+msgstr "Talen"
+
+msgid "Leave the text blank and save to restore the original."
+msgstr "Laat de tekst leeg en sla op om de oorspronkelijke tekst te herstellen."
+
+msgid "Light"
+msgstr "Licht"
+
+msgid "Live preview"
+msgstr "Livevoorbeeld"
+
+msgid "Loading page…"
+msgstr "Pagina laden…"
+
+msgid "Loading translations…"
+msgstr "Vertalingen ophalen…"
+
+msgid "Manage your site languages, language URLs and browser language suggestions."
+msgstr "Beheer je winkeltalen, taaladressen en het browsertaalvoorstel."
+
+msgid "Manual translation"
+msgstr "Handmatige vertaling"
+
+msgid "Migration"
+msgstr "Migratie"
+
+msgid "Mobile"
+msgstr "Mobiel"
+
+msgid "Name in the language switcher"
+msgstr "Naam in de taalkeuze"
+
+msgid "New text in the primary language"
+msgstr "Nieuwe tekst in de hoofdtaal"
+
+msgid "No available language slug was found."
+msgstr "Er is geen vrij taaladres gevonden."
+
+msgid "No segments found"
+msgstr "Geen fragmenten gevonden"
+
+msgid "Off"
+msgstr "Uit"
+
+msgid "One toggle button for two languages"
+msgstr "Eén wisselknop bij twee talen"
+
+msgid "Only on this page"
+msgstr "Alleen op deze pagina"
+
+msgid "Open"
+msgstr "Openen"
+
+msgid "Open a page to get started."
+msgstr "Open een pagina om te beginnen."
+
+msgid "Open visual editor"
+msgstr "Visuele editor openen"
+
+msgid "Original source text"
+msgstr "Originele brontekst"
+
+msgid "Outline"
+msgstr "Contour"
+
+msgid "Page URL"
+msgstr "Pagina-adres"
+
+msgid "Pages"
+msgstr "Pagina’s"
+
+msgid "Partial scan. Enable JavaScript for full results."
+msgstr "Gedeeltelijke scan. Schakel JavaScript in voor alle resultaten."
+
+msgid "Placement"
+msgstr "Plaatsing"
+
+msgid "Plan:"
+msgstr "Abonnement:"
+
+msgid "Posts"
+msgstr "Berichten"
+
+msgid "Preview"
+msgstr "Voorbeeld"
+
+msgid "Primary-language text saved."
+msgstr "Tekst in de hoofdtaal opgeslagen."
+
+msgid "Published page"
+msgstr "Gepubliceerde pagina"
+
+msgid "Remember selected language for (days)"
+msgstr "Taalkeuze onthouden (dagen)"
+
+msgid "Remember the selected language for later visits, cart and checkout"
+msgstr "Onthoud de gekozen taal voor volgende bezoeken en voor de winkelwagen en checkout"
+
+msgid "Retrieve existing language URLs"
+msgstr "Bestaande taaladressen ophalen"
+
+msgid "Retrieve existing language URLs while TranslatePress is active. The original dictionaries remain available to the visual editor."
+msgstr "Haal de bestaande taaladressen op terwijl TranslatePress actief is. De oorspronkelijke woordenboeken blijven beschikbaar voor de eigen vertaaleditor."
+
+msgid "Same as desktop"
+msgstr "Zelfde als desktop"
+
+msgid "Same as the language label"
+msgstr "Zelfde als taalaanduiding"
+
+msgid "Save changes"
+msgstr "Wijzigingen opslaan"
+
+msgid "Save language preference"
+msgstr "Taalvoorkeur opslaan"
+
+msgid "Save language switcher"
+msgstr "Taalkiezer opslaan"
+
+msgid "Save target language"
+msgstr "Doeltaal opslaan"
+
+msgid "Save text"
+msgstr "Tekst opslaan"
+
+msgid "Save translation"
+msgstr "Vertaling opslaan"
+
+msgid "Saved %d Dutch URLs with their linked language versions."
+msgstr "%d Nederlandstalige adressen met gekoppelde taalversies zijn opgeslagen."
+
+msgid "Saving translation…"
+msgstr "Vertaling opslaan…"
+
+msgid "Scan complete."
+msgstr "Scan afgerond."
+
+msgid "Scan failed"
+msgstr "Scan mislukt"
+
+msgid "Scan failed."
+msgstr "Scan mislukt."
+
+msgid "Scan finished with errors. Retry for a complete count."
+msgstr "Scan afgerond met fouten. Probeer opnieuw voor een volledige telling."
+
+msgid "Scan my website"
+msgstr "Scan mijn website"
+
+msgid "Scan public content"
+msgstr "Scan de openbare inhoud"
+
+msgid "Scan started."
+msgstr "Scan gestart."
+
+msgid "Search the source text"
+msgstr "Zoek in de brontekst"
+
+msgid "Short language code"
+msgstr "Korte taalcode"
+
+msgid "Show flags for regional languages"
+msgstr "Toon vlaggen bij regionale talen"
+
+msgid "Side by side"
+msgstr "Naast elkaar"
+
+msgid "Source words"
+msgstr "Bronwoorden"
+
+msgid "Source words only"
+msgstr "Alleen bronwoorden"
+
+msgid "Still to translate"
+msgstr "Nog te vertalen"
+
+msgid "Style"
+msgstr "Stijl"
+
+msgid "Subtotal"
+msgstr "Subtotaal"
+
+msgid "Suggest a language on the first visit based on the browser language"
+msgstr "Stel bij het eerste bezoek een winkeltaal voor op basis van de browsertaal"
+
+msgid "Target language"
+msgstr "Doeltaal"
+
+msgid "Text"
+msgstr "Tekst"
+
+msgid "Text on the page"
+msgstr "Tekst op de pagina"
+
+msgid "The existing TranslatePress installation is required to retrieve the language URLs."
+msgstr "De bestaande TranslatePress-installatie is nodig om de taaladressen op te halen."
+
+msgid "The existing language URLs were saved."
+msgstr "De bestaande taaladressen zijn opgeslagen."
+
+msgid "The existing language settings differ from the prepared store routes."
+msgstr "De bestaande taalinstellingen wijken af van de voorbereide winkelroutes."
+
+msgid "The language is hidden. Saved translations are retained."
+msgstr "De taal is verborgen. De opgeslagen vertalingen blijven bewaard."
+
+msgid "The language slug is taken or invalid. Choose an available code of up to 12 characters."
+msgstr "Het taaladres is in gebruik of ongeldig. Kies een vrije code van maximaal 12 tekens."
+
+msgid "The language was added to the switcher and visual editor."
+msgstr "De taal is toegevoegd aan de taalkeuze en de visuele editor."
+
+msgid "The preview uses your saved settings and active languages."
+msgstr "Het voorbeeld gebruikt je opgeslagen instellingen en actieve talen."
+
+msgid "The request contains too much data."
+msgstr "De aanvraag bevat te veel gegevens."
+
+msgid "The scan counts saved titles, excerpts, content and alt text in published pages, posts and product descriptions. It excludes dynamic theme text, drafts, password-protected pages, checkout and SEO fields from other plugins."
+msgstr "De scan telt opgeslagen titels, samenvattingen, inhoud en alt-teksten in gepubliceerde pagina’s, berichten en productbeschrijvingen. Dynamische thematekst, concepten, wachtwoordpagina’s, checkout en SEO-velden van andere plug-ins vallen buiten deze schatting."
+
+msgid "The text list has an invalid format."
+msgstr "De tekstlijst heeft een ongeldig formaat."
+
+msgid "The text list is too large."
+msgstr "De lijst met teksten is te groot."
+
+msgid "The translation could not be saved."
+msgstr "De vertaling kon niet worden opgeslagen."
+
+msgid "This language setting is unavailable. Refresh the page and try again."
+msgstr "Deze taalinstelling is niet beschikbaar. Vernieuw de pagina en probeer opnieuw."
+
+msgid "Top left"
+msgstr "Linksboven"
+
+msgid "Top right"
+msgstr "Rechtsboven"
+
+msgid "Total"
+msgstr "Totaal"
+
+msgid "Translate manually into one additional language. You can choose from every language in the list."
+msgstr "Vertaal handmatig naar één taal naast je hoofdtaal. Je kunt kiezen uit alle talen in de lijst."
+
+msgid "Translate page"
+msgstr "Pagina vertalen"
+
+msgid "TranslateAll Language Switcher"
+msgstr "TranslateAll Taalkiezer"
+
+msgid "TranslateAll language switcher"
+msgstr "TranslateAll taalkiezer"
+
+msgid "TranslateAll word counter"
+msgstr "TranslateAll woordenteller"
+
+msgid "Translation saved."
+msgstr "Vertaling opgeslagen."
+
+msgid "Two store pages share the same translated URL:"
+msgstr "Twee winkelpagina’s delen hetzelfde vertaalde adres:"
+
+msgid "Unexpected pagination."
+msgstr "Onverwachte paginering."
+
+msgid "Use the settings form to save changes."
+msgstr "Gebruik het beheerformulier om wijzigingen op te slaan."
+
+msgid "Visitors choose their language. A language URL opened directly takes precedence over the remembered preference."
+msgstr "Een bezoeker kiest zelf. Een rechtstreeks geopend taaladres heeft voorrang op de onthouden voorkeur."
+
+msgid "Visual editor"
+msgstr "Visuele editor"
+
+msgid "Website word counter"
+msgstr "Website-woordenteller"
+
+msgid "Wherever the same text appears"
+msgstr "Overal bij dezelfde tekst"
+
+msgid "WooCommerce products"
+msgstr "WooCommerce-producten"
+
+msgid "Word counter"
+msgstr "Woordenteller"
+
+msgid "WordPress and WooCommerce built-in text uses the available language pack. Translate your own store text in the visual editor."
+msgstr "Voor standaardteksten in WordPress en WooCommerce gebruikt de winkel het beschikbare taalpakket. Je kunt je eigen winkelteksten vertalen in de visuele editor."
+
+msgid "WordPress could not process the request."
+msgstr "WordPress kon het verzoek niet verwerken."
+
+msgid "WordPress could not save the translation."
+msgstr "WordPress kon de vertaling niet bewaren."
+
+msgid "WordPress locale"
+msgstr "WordPress-locale"
+
+msgid "WordPress view"
+msgstr "WordPress-weergave"
+
+msgid "You do not have permission to change these settings."
+msgstr "Je hebt geen toegang tot deze instellingen."
+
+msgid "You have an unsaved translation. Continue without saving?"
+msgstr "Je hebt een onopgeslagen vertaling. Wil je doorgaan zonder op te slaan?"
+
+msgid "Your free target language was saved."
+msgstr "Je gratis doeltaal is opgeslagen."
+
+msgid "block to a page or template, or use"
+msgstr "toe in een pagina of template, of gebruik"
+
+msgid "in a shortcode block, widget or page builder."
+msgstr "in een shortcodeblok, widget of pagebuilder."
+
+msgid "uses a compact button with a flag and language code. The button opens a popup on mobile."
+msgstr "gebruikt een compacte knop met vlag en taalcode. Op mobiel opent de knop een popup."
+
