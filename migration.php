@@ -194,10 +194,14 @@ add_action( 'admin_menu', static function () {
 		<div class="wrap lt-admin">
 			<?php ledtranslate_admin_header( __( 'Migration', 'translateall-client' ), __( 'Import existing translations and language URLs.', 'translateall-client' ), 'ledshop-vertalen-migratie' ); ?>
 			<div class="lt-card lt-secondary-page">
-			<p><?php echo esc_html( sprintf( __( 'Saved %d Dutch URLs with their linked language versions.', 'translateall-client' ), $count ) ); ?></p>
+			<p><?php
+			/* translators: %d is the number of saved original-language URLs. */
+			echo esc_html( sprintf( __( 'Saved %d Dutch URLs with their linked language versions.', 'translateall-client' ), $count ) ); ?></p>
 			<p><?php esc_html_e( 'Retrieve existing language URLs while TranslatePress is active. The original dictionaries remain available to the visual editor.', 'translateall-client' ); ?></p>
 			<?php foreach ( ledtranslate_legacy_block_counts() as $language => $blocks ) : ?>
-				<p><?php echo esc_html( sprintf( __( '%s · %d existing translation blocks with HTML formatting', 'translateall-client' ), strtoupper( $language ), $blocks ) ); ?></p>
+				<p><?php
+				/* translators: 1: Language code. 2: Number of existing translation blocks. */
+				echo esc_html( sprintf( __( '%1$s · %2$d existing translation blocks with HTML formatting', 'translateall-client' ), strtoupper( $language ), $blocks ) ); ?></p>
 			<?php endforeach; ?>
 			<?php if ( function_exists( 'wc_get_checkout_url' ) && $count ) : ?>
 				<p><?php foreach ( ledtranslate_languages() as $code => $label ) :
@@ -225,10 +229,10 @@ add_action( 'admin_menu', static function () {
 
 add_action( 'admin_post_ledtranslate_prepare_migration', static function () {
 	if ( ledtranslate_request_method() !== 'POST' ) {
-		wp_die( __( 'Use the settings form to save changes.', 'translateall-client' ), '', array( 'response' => 405 ) );
+		wp_die( esc_html__( 'Use the settings form to save changes.', 'translateall-client' ), '', array( 'response' => 405 ) );
 	}
 	if ( ! current_user_can( 'manage_options' ) ) {
-		wp_die( __( 'Insufficient permissions.', 'translateall-client' ), '', array( 'response' => 403 ) );
+		wp_die( esc_html__( 'Insufficient permissions.', 'translateall-client' ), '', array( 'response' => 403 ) );
 	}
 	check_admin_referer( 'ledtranslate_prepare_migration' );
 	$data = ledtranslate_prepare_legacy_routes();

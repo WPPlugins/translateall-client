@@ -172,7 +172,7 @@ function ledtranslate_word_counter_page() {
 					</select>
 					<button type="submit" class="lt-button lt-primary"><?php esc_html_e( 'Scan my website', 'translateall-client' ); ?></button>
 				</form>
-				<p role="status" id="lt-word-status"><?php echo $rows ? ( $complete ? __( 'Scan complete.', 'translateall-client' ) : __( 'Partial scan. Enable JavaScript for full results.', 'translateall-client' ) ) : ''; ?></p>
+				<p role="status" id="lt-word-status"><?php echo $rows ? ( $complete ? esc_html__( 'Scan complete.', 'translateall-client' ) : esc_html__( 'Partial scan. Enable JavaScript for full results.', 'translateall-client' ) ) : ''; ?></p>
 				<div class="lt-word-results"<?php echo $rows ? '' : ' hidden'; ?>>
 					<table class="widefat striped">
 						<thead><tr><th scope="col"><?php esc_html_e( 'Content', 'translateall-client' ); ?></th><th scope="col"><?php esc_html_e( 'Items', 'translateall-client' ); ?></th><th scope="col"><?php esc_html_e( 'Source words', 'translateall-client' ); ?></th><th scope="col" data-missing<?php echo $rows && $selected === 'nl' ? ' hidden' : ''; ?>><?php esc_html_e( 'Still to translate', 'translateall-client' ); ?></th></tr></thead>
@@ -185,7 +185,7 @@ function ledtranslate_word_counter_page() {
 							<?php endforeach; ?>
 						</tbody><tfoot>
 							<?php if ( $rows ) : ?>
-								<tr><th scope="row"><?php echo $complete ? __( 'Total', 'translateall-client' ) : __( 'Subtotal', 'translateall-client' ); ?></th>
+								<tr><th scope="row"><?php echo $complete ? esc_html__( 'Total', 'translateall-client' ) : esc_html__( 'Subtotal', 'translateall-client' ); ?></th>
 								<td><?php echo esc_html( number_format_i18n( array_sum( array_column( $rows, 'resources' ) ) ) ); ?></td>
 								<td><?php echo esc_html( number_format_i18n( array_sum( array_column( $rows, 'words' ) ) ) ); ?></td>
 								<?php if ( $selected !== 'nl' ) : ?><td><?php echo esc_html( number_format_i18n( array_sum( array_column( $rows, 'missing' ) ) ) ); ?></td><?php endif; ?></tr>

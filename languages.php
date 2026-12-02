@@ -137,10 +137,10 @@ add_action( 'admin_menu', static function () {
 
 add_action( 'admin_post_ledtranslate_languages', static function () {
 	if ( ledtranslate_request_method() !== 'POST' ) {
-		wp_die( __( 'Use the settings form to save changes.', 'translateall-client' ), '', array( 'response' => 405 ) );
+		wp_die( esc_html__( 'Use the settings form to save changes.', 'translateall-client' ), '', array( 'response' => 405 ) );
 	}
 	if ( ! current_user_can( 'manage_options' ) ) {
-		wp_die( __( 'You do not have permission to change these settings.', 'translateall-client' ), '', array( 'response' => 403 ) );
+		wp_die( esc_html__( 'You do not have permission to change these settings.', 'translateall-client' ), '', array( 'response' => 403 ) );
 	}
 	check_admin_referer( 'ledtranslate_languages' );
 	$mode = isset( $_POST['mode'] ) && is_string( $_POST['mode'] ) ? sanitize_key( wp_unslash( $_POST['mode'] ) ) : '';

@@ -1,8 +1,8 @@
 <?php
 /**
- * Plugin Name: TranslateAll
- * Description: Visuele editor voor handmatige vertaling van WordPress en WooCommerce.
- * Version: 2.0.8
+ * Plugin Name: TranslateAll – Visual Website Translation
+ * Description: Translate pages and WooCommerce products in a live visual editor and add a language switcher.
+ * Version: 2.0.10
  * Requires at least: 6.8
  * Requires PHP: 8.2
  * Author: seoboost
@@ -21,7 +21,7 @@ add_action( 'init', static function () {
 // The separately installed 2.0.x add-on reads this published API marker.
 // phpcs:ignore WordPress.NamingConventions.PrefixAllGlobals.NonPrefixedConstantFound
 define( 'TRANSLATEALL_CORE_API', 1 );
-define( 'LEDTRANSLATE_VERSION', '2.0.8' );
+define( 'LEDTRANSLATE_VERSION', '2.0.10' );
 require_once __DIR__ . '/languages.php';
 require_once __DIR__ . '/routing.php';
 require_once __DIR__ . '/translations.php';

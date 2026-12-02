@@ -261,7 +261,7 @@ add_action( 'admin_enqueue_scripts', static function () {
 
 add_action( 'admin_post_ledtranslate_switcher', static function () {
 	if ( ledtranslate_request_method() !== 'POST' || ! current_user_can( 'manage_options' ) ) {
-		wp_die( __( 'You do not have permission to change these settings.', 'translateall-client' ), '', array( 'response' => 403 ) );
+		wp_die( esc_html__( 'You do not have permission to change these settings.', 'translateall-client' ), '', array( 'response' => 403 ) );
 	}
 	check_admin_referer( 'ledtranslate_switcher' );
 	$input = isset( $_POST['switcher'] ) && is_array( $_POST['switcher'] ) ? map_deep( wp_unslash( $_POST['switcher'] ), 'sanitize_text_field' ) : array();

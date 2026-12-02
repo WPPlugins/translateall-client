@@ -1,8 +1,8 @@
 msgid ""
 msgstr "Project-Id-Version: translateall-client\nContent-Type: text/plain; charset=UTF-8\nPlural-Forms: nplurals=2; plural=(n != 1);\n"
 
-msgid "%s · %d existing translation blocks with HTML formatting"
-msgstr "%s · %d bestaande vertaalblokken met HTML-opmaak"
+msgid "%1$s · %2$d existing translation blocks with HTML formatting"
+msgstr "%1$s · %2$d bestaande vertaalblokken met HTML-opmaak"
 
 msgid "A store URL cannot be migrated reliably."
 msgstr "Een winkeladres kan niet betrouwbaar worden overgenomen."
@@ -532,3 +532,63 @@ msgstr "in een shortcodeblok, widget of pagebuilder."
 msgid "uses a compact button with a flag and language code. The button opens a popup on mobile."
 msgstr "gebruikt een compacte knop met vlag en taalcode. Op mobiel opent de knop een popup."
 
+
+msgid "AI words remaining"
+msgstr "Resterende AI-woorden"
+
+msgid "Automatic translation"
+msgstr "Automatische vertaling"
+
+msgid "Automatically translate visited public pages"
+msgstr "Vertaal bezochte openbare pagina’s automatisch"
+
+msgid "Automatically translate visited public pages with your one-time 3,000-word allowance."
+msgstr "Vertaal bezochte openbare pagina’s automatisch met een eenmalig tegoed van 3.000 woorden."
+
+msgid "Choose a target language first. The Free AI key links the allowance to this site and that language."
+msgstr "Kies eerst een doeltaal. Je gratis AI-sleutel koppelt het tegoed aan deze site en die taal."
+
+msgid "Disconnect"
+msgstr "Verbinding verbreken"
+
+msgid "Free AI"
+msgstr "Gratis AI"
+
+msgid "Free AI could not complete the request. Check the key, site address and target language."
+msgstr "Gratis AI kon de aanvraag niet voltooien. Controleer de sleutel, het siteadres en de doeltaal."
+
+msgid "Free AI could not connect. Set a target language, use the key emailed for this site and make sure OpenSSL is available."
+msgstr "Gratis AI kon geen verbinding maken. Kies een doeltaal, gebruik de sleutel die je voor deze site per e-mail kreeg en controleer of OpenSSL beschikbaar is."
+
+msgid "Free AI is paused. Select the original target language to resume."
+msgstr "Gratis AI is gepauzeerd. Kies de oorspronkelijke doeltaal om verder te gaan."
+
+msgid "Free AI key"
+msgstr "Gratis AI-sleutel"
+
+msgid "Free AI settings saved."
+msgstr "Instellingen voor Gratis AI opgeslagen."
+
+msgid "Get a Free AI key"
+msgstr "Vraag een gratis AI-sleutel aan"
+
+msgid "Leave blank to keep your current key."
+msgstr "Laat dit veld leeg om je huidige sleutel te behouden."
+
+msgid "Privacy policy"
+msgstr "Privacybeleid"
+
+msgid "Save Free AI settings"
+msgstr "Instellingen voor Gratis AI opslaan"
+
+msgid "See plans with more AI words"
+msgstr "Bekijk plannen met meer AI-woorden"
+
+msgid "When enabled, TranslateAll sends eligible public text, the target language and your site address to the hosted service. Processing uses OpenAI. Saved or manually translated text is kept."
+msgstr "Na inschakeling stuurt TranslateAll de te vertalen openbare tekst, de doeltaal en je siteadres naar de online vertaaldienst. OpenAI verwerkt de tekst. Opgeslagen en handmatige vertalingen blijven behouden."
+
+msgid "You cannot change Free AI settings."
+msgstr "Je kunt de instellingen voor Gratis AI niet wijzigen."
+
+msgid "Your AI allowance is used up. Your saved translations remain available and you can continue translating manually."
+msgstr "Je AI-tegoed is op. Je opgeslagen vertalingen blijven beschikbaar en je kunt handmatig blijven vertalen."
