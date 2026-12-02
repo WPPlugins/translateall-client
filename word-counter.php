@@ -160,16 +160,18 @@ function ledtranslate_word_counter_page() {
 			<section class="lt-card lt-stack" id="lt-word-counter" data-endpoint="<?php echo esc_url( rest_url( 'ledtranslate/v1/word-count' ) ); ?>" data-nonce="<?php echo esc_attr( wp_create_nonce( 'wp_rest' ) ); ?>" data-types="<?php echo esc_attr( wp_json_encode( ledtranslate_word_counter_types() ) ); ?>">
 				<h2><?php esc_html_e( 'Scan public content', 'translateall-client' ); ?></h2>
 				<p><?php esc_html_e( 'The scan counts saved titles, excerpts, content and alt text in published pages, posts and product descriptions. It excludes dynamic theme text, drafts, password-protected pages, checkout and SEO fields from other plugins.', 'translateall-client' ); ?></p>
-				<form class="lt-form-actions" method="post" action="<?php echo esc_url( admin_url( 'admin.php?page=ledshop-vertalen-word-count' ) ); ?>">
+				<form class="lt-inline-form" method="post" action="<?php echo esc_url( admin_url( 'admin.php?page=ledshop-vertalen-word-count' ) ); ?>">
 					<?php wp_nonce_field( 'ledtranslate_word_counter_scan' ); ?>
 					<input type="hidden" name="ta_word_counter_scan" value="1">
-					<label for="lt-word-locale"><?php esc_html_e( 'Language to scan', 'translateall-client' ); ?></label>
-					<select id="lt-word-locale" name="locale">
-						<option value="nl" <?php selected( $selected, 'nl' ); ?>><?php esc_html_e( 'Source words only', 'translateall-client' ); ?></option>
-						<?php foreach ( array_diff_key( $languages, array( 'nl' => true ) ) as $locale => $name ) : ?>
-							<option value="<?php echo esc_attr( $locale ); ?>" <?php selected( $selected, $locale ); ?>><?php echo esc_html( $name ); ?></option>
-						<?php endforeach; ?>
-					</select>
+					<div class="lt-field">
+						<label for="lt-word-locale"><?php esc_html_e( 'Language to scan', 'translateall-client' ); ?></label>
+						<select id="lt-word-locale" name="locale">
+							<option value="nl" <?php selected( $selected, 'nl' ); ?>><?php esc_html_e( 'Source words only', 'translateall-client' ); ?></option>
+							<?php foreach ( array_diff_key( $languages, array( 'nl' => true ) ) as $locale => $name ) : ?>
+								<option value="<?php echo esc_attr( $locale ); ?>" <?php selected( $selected, $locale ); ?>><?php echo esc_html( $name ); ?></option>
+							<?php endforeach; ?>
+						</select>
+					</div>
 					<button type="submit" class="lt-button lt-primary"><?php esc_html_e( 'Scan my website', 'translateall-client' ); ?></button>
 				</form>
 				<p role="status" id="lt-word-status"><?php echo $rows ? ( $complete ? esc_html__( 'Scan complete.', 'translateall-client' ) : esc_html__( 'Partial scan. Enable JavaScript for full results.', 'translateall-client' ) ) : ''; ?></p>

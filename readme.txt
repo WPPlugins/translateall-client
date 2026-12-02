@@ -1,18 +1,18 @@
-=== TranslateAll – Visual Website Translation ===
+=== TranslateAll – Visual & AI Website Translation ===
 Contributors: seoboostbv
 Tags: translation, multilingual, language switcher, visual editor, woocommerce
 Requires at least: 6.8
 Tested up to: 7.1
 Requires PHP: 8.2
-Stable tag: 2.0.10
+Stable tag: 2.0.11
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/old-licenses/gpl-2.0.html
 
-Translate pages and WooCommerce products in a live visual editor. Add a second language and give visitors a switcher that fits your site.
+Translate WordPress and WooCommerce in a visual editor. Start with 3,000 free AI translation words and add a language switcher.
 
 == Description ==
 
-**Translate your website as you see it.** Open a page, click the text you want to translate, and see your wording in context. TranslateAll is a visual translation plugin for WordPress and WooCommerce. Start with one additional language and give visitors a way to switch.
+**Translate your WordPress or WooCommerce site right on the page.** Click the text you want to translate and review your wording in the visual editor. With optional TranslateAll AI, you can get a first draft for up to **3,000 source words free**, then edit it in place. Choose one additional language and help visitors switch between versions of your site.
 
 ### Make your first translation
 
@@ -31,9 +31,19 @@ Translate pages and WooCommerce products in a live visual editor. Add a second l
 * **Word counter.** Estimate how much publicly visible text remains to be translated.
 * **Translations stored on your site.** Your translations are saved in your WordPress database. Free manual translation requires no account, license key, or external translation service.
 
+### Automatic AI translation with 3,000 free words
+
+Your free TranslateAll account includes a one-time allowance of **3,000 source words** for one site and one active target language at a time. Request a site key in your account, then connect it and enable automatic translation under **TranslateAll → Free AI** in WordPress. [Open your TranslateAll account](https://www.gettranslateall.com/my-account/translateall/).
+
+TranslateAll AI fills missing translations for eligible public pages, posts and products as visitors open them. If you switch your active target language, the same key and remaining allowance apply. You can edit AI translations in the visual editor. After you use your allowance, saved translations stay on your site and you can keep translating manually.
+
+Use readable permalinks for posts, pages and products. Free AI requires OpenSSL to store the site key and a working WordPress cron to process visits in the background.
+
+The optional service receives eligible public text, the target language, the site address, and the site key needed to authenticate requests. TranslateAll uses OpenAI to produce translations and records the number of source words processed. The service is subject to the [TranslateAll privacy policy](https://www.gettranslateall.com/privacy-policy/) and [sales terms](https://www.gettranslateall.com/sales-terms/).
+
 ### More languages and multilingual SEO
 
-[TranslateAll Pro and Developer](https://www.gettranslateall.com/plans/) use a separate add-on for additional target languages, automatic translation, and multilingual SEO.
+[TranslateAll Pro and Developer](https://www.gettranslateall.com/plans/) use a separate add-on for additional target languages, higher annual AI allowances, site-wide translation workflows, and multilingual SEO.
 
 == Installation ==
 
@@ -55,6 +65,10 @@ You can choose one active target language alongside your site’s original langu
 
 Yes. Open a public product page in the visual editor to translate selectable text such as the product description. Check the result using the language switcher on the published page.
 
+= How many free AI translation words do I get? =
+
+Your account includes 3,000 source words once for one site. The service translates into one active target language at a time. If you need a larger AI allowance, see the [Pro and Developer plans](https://www.gettranslateall.com/plans/).
+
 = Where are my translations stored? =
 
 Your translations stay in your WordPress database. Include the database in your backups when you move or update your site.
@@ -74,6 +88,12 @@ Yes. If your installation uses the `translateall-client` plugin folder, back up 
 3. Configure the language switcher layout and placement.
 
 == Changelog ==
+
+= 2.0.11 =
+* Added optional TranslateAll AI for visited public pages with a 3,000-word free allowance.
+* Free AI follows your selected target language with the same site key and remaining AI words.
+* Improved the layout and readability of the visual editor and settings screens.
+* Updated the TranslateAll logo in the dashboard and visual editor.
 
 = 2.0.10 =
 * Refreshed the plugin display name and WordPress.org listing.

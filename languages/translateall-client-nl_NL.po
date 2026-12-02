@@ -545,8 +545,8 @@ msgstr "Vertaal bezochte openbare pagina’s automatisch"
 msgid "Automatically translate visited public pages with your one-time 3,000-word allowance."
 msgstr "Vertaal bezochte openbare pagina’s automatisch met een eenmalig tegoed van 3.000 woorden."
 
-msgid "Choose a target language first. The Free AI key links the allowance to this site and that language."
-msgstr "Kies eerst een doeltaal. Je gratis AI-sleutel koppelt het tegoed aan deze site en die taal."
+msgid "Choose a target language in Languages. If you change it, you can keep using the same key and remaining AI words on this site."
+msgstr "Kies een doeltaal onder Talen. Als je van taal wisselt, behoud je dezelfde sleutel en de resterende AI-woorden voor deze site."
 
 msgid "Disconnect"
 msgstr "Verbinding verbreken"
@@ -560,8 +560,8 @@ msgstr "Gratis AI kon de aanvraag niet voltooien. Controleer de sleutel, het sit
 msgid "Free AI could not connect. Set a target language, use the key emailed for this site and make sure OpenSSL is available."
 msgstr "Gratis AI kon geen verbinding maken. Kies een doeltaal, gebruik de sleutel die je voor deze site per e-mail kreeg en controleer of OpenSSL beschikbaar is."
 
-msgid "Free AI is paused. Select the original target language to resume."
-msgstr "Gratis AI is gepauzeerd. Kies de oorspronkelijke doeltaal om verder te gaan."
+msgid "Free AI is paused. Choose a target language in Languages to resume."
+msgstr "Gratis AI is gepauzeerd. Kies een doeltaal onder Talen om verder te gaan."
 
 msgid "Free AI key"
 msgstr "Gratis AI-sleutel"

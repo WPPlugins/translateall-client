@@ -2,7 +2,7 @@
 defined( 'ABSPATH' ) || exit;
 
 add_action( 'admin_menu', function () {
-	$hook = add_menu_page( 'TranslateAll', 'TranslateAll', 'manage_options', 'ledshop-vertalen', 'ledtranslate_editor', 'dashicons-translation', 58 );
+	$hook = add_menu_page( 'TranslateAll', 'TranslateAll', 'manage_options', 'ledshop-vertalen', 'ledtranslate_editor', plugins_url( 'assets/translateall-logo.png', __FILE__ ), 58 );
 	add_filter( 'admin_body_class', static function ( $classes ) use ( $hook ) {
 		return get_current_screen()?->id === $hook && ledtranslate_editor_fullscreen() ? $classes . ' lt-editor-fullscreen' : $classes;
 	} );
@@ -11,7 +11,7 @@ add_action( 'admin_menu', function () {
 			return;
 		}
 		wp_dequeue_style( 'wp-view-transitions-admin' );
-		wp_enqueue_style( 'ledtranslate-editor', plugins_url( 'assets/editor.css', __FILE__ ), array( 'ledtranslate-admin' ), LEDTRANSLATE_VERSION );
+		wp_enqueue_style( 'ledtranslate-editor', plugins_url( 'assets/editor.css', __FILE__ ), array( 'ledtranslate-admin' ), LEDTRANSLATE_VERSION . '.' . filemtime( __DIR__ . '/assets/editor.css' ) );
 		$dependencies = apply_filters( 'ledtranslate_editor_dependencies', array() );
 		wp_enqueue_script( 'ledtranslate-editor', plugins_url( 'assets/editor.js', __FILE__ ), $dependencies, LEDTRANSLATE_VERSION, true );
 		wp_localize_script( 'ledtranslate-editor', 'ledtranslateEditorMessages', array(
@@ -74,18 +74,20 @@ function ledtranslate_front_editor_url() {
 add_action( 'admin_bar_menu', function ( $bar ) {
 	$url = ledtranslate_front_editor_url();
 	if ( $url ) {
-		$bar->add_node( array( 'id' => 'ledtranslate', 'title' => '<span class="ab-icon dashicons dashicons-translation" aria-hidden="true"></span><span class="ab-label">' . esc_html__( 'Translate page', 'translateall-client' ) . '</span>', 'href' => $url ) );
+		$bar->add_node( array( 'id' => 'ledtranslate', 'title' => '<span class="ab-icon lt-toolbar-icon" aria-hidden="true"><img src="' . esc_url( plugins_url( 'assets/translateall-logo.png', __FILE__ ) ) . '" width="18" height="18" alt="" translate="no"></span><span class="ab-label">' . esc_html__( 'Translate page', 'translateall-client' ) . '</span>', 'href' => $url ) );
 	}
 }, 80 );
 
 add_action( 'wp_enqueue_scripts', static function () {
 	if ( is_admin_bar_showing() && ledtranslate_front_editor_url() ) {
 		wp_add_inline_style( 'admin-bar', '
+			#wpadminbar #wp-admin-bar-ledtranslate .lt-toolbar-icon img { display: block; width: 18px; height: 18px; margin: 0; }
 			@media (max-width: 782px) {
 				#wpadminbar li#wp-admin-bar-ledtranslate { display: block; }
 				#wpadminbar #wp-admin-bar-ledtranslate > a { padding: 0 7px; }
 				#wpadminbar #wp-admin-bar-ledtranslate .ab-icon { margin: 0; padding: 0; }
-				#wpadminbar #wp-admin-bar-ledtranslate .ab-icon::before { top: 0; font-size: 24px; line-height: 46px; }
+				#wpadminbar #wp-admin-bar-ledtranslate .lt-toolbar-icon { height: 46px; display: flex; align-items: center; }
+				#wpadminbar #wp-admin-bar-ledtranslate .lt-toolbar-icon img { width: 24px; height: 24px; }
 				#wpadminbar #wp-admin-bar-ledtranslate .ab-label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
 			}
 		' );

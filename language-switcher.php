@@ -330,7 +330,10 @@ function ledtranslate_switcher_admin_page() {
 						<summary><?php esc_html_e( 'Custom style colours', 'translateall-client' ); ?></summary>
 						<div class="lt-form-columns lt-switcher-admin-colors">
 							<?php foreach ( array( 'surface' => __( 'Background', 'translateall-client' ), 'ink' => __( 'Text', 'translateall-client' ), 'accent' => 'Accent' ) as $key => $label ) : ?>
-								<label><?php echo esc_html( $label ); ?> <input type="color" name="switcher[<?php echo esc_attr( $key ); ?>]" value="<?php echo esc_attr( $settings[ $key ] ); ?>"></label>
+								<div class="lt-field">
+									<label for="lt-switcher-color-<?php echo esc_attr( $key ); ?>"><?php echo esc_html( $label ); ?></label>
+									<input id="lt-switcher-color-<?php echo esc_attr( $key ); ?>" type="color" name="switcher[<?php echo esc_attr( $key ); ?>]" value="<?php echo esc_attr( $settings[ $key ] ); ?>">
+								</div>
 							<?php endforeach; ?>
 						</div>
 					</details>

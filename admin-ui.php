@@ -15,7 +15,7 @@ function ledtranslate_admin_sections() {
 add_action( 'admin_enqueue_scripts', static function () {
 	$page = sanitize_key( ledtranslate_query_text( 'page' ) );
 	if ( isset( ledtranslate_admin_sections()[ $page ] ) ) {
-		wp_enqueue_style( 'ledtranslate-admin', plugins_url( 'assets/admin.css', __FILE__ ), array(), LEDTRANSLATE_VERSION );
+		wp_enqueue_style( 'ledtranslate-admin', plugins_url( 'assets/admin.css', __FILE__ ), array(), LEDTRANSLATE_VERSION . '.' . filemtime( __DIR__ . '/assets/admin.css' ) );
 	}
 } );
 
@@ -23,7 +23,7 @@ function ledtranslate_admin_header( $title, $description, $current, $plan_label 
 	?>
 	<header class="lt-admin-header">
 		<div class="lt-brand">
-			<span class="dashicons dashicons-translation" aria-hidden="true"></span> TranslateAll
+			<img class="lt-brand-icon" src="<?php echo esc_url( plugins_url( 'assets/translateall-logo.png', __FILE__ ) ); ?>" width="32" height="32" alt="" translate="no"> TranslateAll
 			<?php if ( $plan_label !== '' ) : ?>
 				<span class="screen-reader-text"><?php esc_html_e( 'Plan:', 'translateall-client' ); ?> </span><span class="lt-plan-badge" data-plan="<?php echo esc_attr( strtolower( $plan_label ) ); ?>"><?php echo esc_html( $plan_label ); ?></span>
 			<?php endif; ?>
